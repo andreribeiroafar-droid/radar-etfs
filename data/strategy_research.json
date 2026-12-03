@@ -2,7 +2,7 @@
   "schema": 1,
   "type": "historical-research-not-live-trading",
   "data_source": "Yahoo Finance via yfinance (não oficial; adjusted daily closes)",
-  "data_as_of": "2026-12-02T17:25:56+00:00",
+  "data_as_of": "2026-12-03T21:31:30+00:00",
   "method": "signals at close t; virtual fills at next adjusted close; illustrative 0.15% each side",
   "limitations": [
     "adjusted prices may not represent tradeable fills",
@@ -15,8 +15,8 @@
     "EQAC.MI": {
       "isin_unverified": "IE00BFZXGZ54",
       "currency": "EUR",
-      "train_end": "2024-06-17",
-      "test_start": "2024-06-18",
+      "train_end": "2024-06-18",
+      "test_start": "2024-06-19",
       "train": {
         "swing": {
           "final_eur": 1000.47,
@@ -24,49 +24,49 @@
           "max_drawdown_pct": -6.558,
           "trade_count": 70,
           "invested_eur": 8750.0,
-          "benchmark_return_pct": 149.111,
+          "benchmark_return_pct": 150.52,
           "benchmark_max_drawdown_pct": -30.955,
-          "excess_return_pp": -149.065
+          "excess_return_pp": -150.474
         },
         "accumulate": {
-          "final_eur": 2751.47,
-          "return_pct": 175.147,
+          "final_eur": 2767.03,
+          "return_pct": 176.703,
           "max_drawdown_pct": -30.955,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 149.111,
+          "benchmark_return_pct": 150.52,
           "benchmark_max_drawdown_pct": -30.955,
-          "excess_return_pp": 26.036
+          "excess_return_pp": 26.183
         }
       },
       "test": {
         "swing": {
-          "final_eur": 1019.23,
-          "return_pct": 1.923,
+          "final_eur": 1023.1,
+          "return_pct": 2.31,
           "max_drawdown_pct": -3.58,
           "trade_count": 23,
           "invested_eur": 3000.0,
-          "benchmark_return_pct": 36.667,
+          "benchmark_return_pct": 38.209,
           "benchmark_max_drawdown_pct": -26.689,
-          "excess_return_pp": -34.743
+          "excess_return_pp": -35.899
         },
         "accumulate": {
-          "final_eur": 1408.34,
-          "return_pct": 40.834,
+          "final_eur": 1431.08,
+          "return_pct": 43.108,
           "max_drawdown_pct": -26.689,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 36.667,
+          "benchmark_return_pct": 38.209,
           "benchmark_max_drawdown_pct": -26.689,
-          "excess_return_pp": 4.167
+          "excess_return_pp": 4.899
         }
       }
     },
     "IBCF.DE": {
       "isin_unverified": "IE00B3ZW0K18",
       "currency": "EUR",
-      "train_end": "2023-11-28",
-      "test_start": "2023-11-29",
+      "train_end": "2023-11-29",
+      "test_start": "2023-11-30",
       "train": {
         "swing": {
           "final_eur": 994.47,
@@ -74,49 +74,49 @@
           "max_drawdown_pct": -5.0,
           "trade_count": 48,
           "invested_eur": 6000.0,
-          "benchmark_return_pct": 91.606,
+          "benchmark_return_pct": 90.503,
           "benchmark_max_drawdown_pct": -35.055,
-          "excess_return_pp": -92.159
+          "excess_return_pp": -91.056
         },
         "accumulate": {
-          "final_eur": 1846.35,
-          "return_pct": 84.635,
+          "final_eur": 1843.55,
+          "return_pct": 84.355,
           "max_drawdown_pct": -35.055,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 91.606,
+          "benchmark_return_pct": 90.503,
           "benchmark_max_drawdown_pct": -35.055,
-          "excess_return_pp": -6.971
+          "excess_return_pp": -6.148
         }
       },
       "test": {
         "swing": {
-          "final_eur": 1023.43,
-          "return_pct": 2.343,
+          "final_eur": 1023.48,
+          "return_pct": 2.348,
           "max_drawdown_pct": -3.193,
           "trade_count": 11,
           "invested_eur": 1500.0,
-          "benchmark_return_pct": 57.07,
+          "benchmark_return_pct": 57.476,
           "benchmark_max_drawdown_pct": -18.338,
-          "excess_return_pp": -54.726
+          "excess_return_pp": -55.128
         },
         "accumulate": {
-          "final_eur": 1492.68,
-          "return_pct": 49.268,
+          "final_eur": 1482.15,
+          "return_pct": 48.215,
           "max_drawdown_pct": -18.338,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 57.07,
+          "benchmark_return_pct": 57.476,
           "benchmark_max_drawdown_pct": -18.338,
-          "excess_return_pp": -7.802
+          "excess_return_pp": -9.261
         }
       }
     },
     "EUNL.DE": {
       "isin_unverified": "IE00B4L5Y983",
       "currency": "EUR",
-      "train_end": "2023-11-28",
-      "test_start": "2023-11-29",
+      "train_end": "2023-11-29",
+      "test_start": "2023-11-30",
       "train": {
         "swing": {
           "final_eur": 1046.11,
@@ -124,19 +124,19 @@
           "max_drawdown_pct": -2.978,
           "trade_count": 32,
           "invested_eur": 4000.0,
-          "benchmark_return_pct": 93.496,
+          "benchmark_return_pct": 93.573,
           "benchmark_max_drawdown_pct": -33.632,
-          "excess_return_pp": -88.885
+          "excess_return_pp": -88.961
         },
         "accumulate": {
-          "final_eur": 1848.56,
-          "return_pct": 84.856,
+          "final_eur": 1853.24,
+          "return_pct": 85.324,
           "max_drawdown_pct": -33.632,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 93.496,
+          "benchmark_return_pct": 93.573,
           "benchmark_max_drawdown_pct": -33.632,
-          "excess_return_pp": -8.64
+          "excess_return_pp": -8.248
         }
       },
       "test": {
@@ -146,19 +146,19 @@
           "max_drawdown_pct": -3.478,
           "trade_count": 6,
           "invested_eur": 750.0,
-          "benchmark_return_pct": 65.449,
+          "benchmark_return_pct": 65.336,
           "benchmark_max_drawdown_pct": -21.726,
-          "excess_return_pp": -65.038
+          "excess_return_pp": -64.925
         },
         "accumulate": {
-          "final_eur": 1559.94,
-          "return_pct": 55.994,
+          "final_eur": 1555.12,
+          "return_pct": 55.512,
           "max_drawdown_pct": -21.726,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 65.449,
+          "benchmark_return_pct": 65.336,
           "benchmark_max_drawdown_pct": -21.726,
-          "excess_return_pp": -9.455
+          "excess_return_pp": -9.824
         }
       }
     }
