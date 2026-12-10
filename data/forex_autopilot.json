@@ -2,17 +2,22 @@
   "schema": 1,
   "engine": "forex-autopilot-4.2",
   "started_on": "2026-10-30",
-  "last_processed": "2026-12-09",
+  "last_processed": "2026-12-10",
   "cash": 748.67260054,
   "trade_count": 2,
-  "pending": null,
+  "pending": {
+    "side": "sell",
+    "pair": "eurjpy",
+    "signal_date": "2026-12-10",
+    "reason": "prazo máximo de 10 sessões"
+  },
   "position": {
     "pair": "eurjpy",
     "buy_date": "2026-11-24",
     "entry_rate": 174.623001,
     "foreign_units": 43590.266624624994,
     "eur_debited": 250.0,
-    "bars_held": 9
+    "bars_held": 10
   },
   "closed": [
     {
@@ -74,9 +79,14 @@
       "date": "2026-11-24",
       "event": "buy-filled",
       "details": "eurjpy: 250 EUR virtuais; fecho 174.623001; custo entrada 0,15%"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "sell-signal",
+      "details": "eurjpy: prazo máximo de 10 sessões; P/L indicativo -0.55%; saída somente no próximo fecho"
     }
   ],
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "status": "active",
-  "last_attempt_utc": "2026-12-09T06:42:29+00:00"
+  "last_attempt_utc": "2026-12-10T10:21:33+00:00"
 }
