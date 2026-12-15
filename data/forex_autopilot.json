@@ -2,10 +2,15 @@
   "schema": 1,
   "engine": "forex-autopilot-4.2",
   "started_on": "2026-10-30",
-  "last_processed": "2026-12-11",
+  "last_processed": "2026-12-15",
   "cash": 997.9774061,
   "trade_count": 2,
-  "pending": null,
+  "pending": {
+    "side": "buy",
+    "pair": "eurusd",
+    "signal_date": "2026-12-15",
+    "reason": "queda persistente do EUR face à moeda, com filtros técnicos"
+  },
   "position": null,
   "closed": [
     {
@@ -90,9 +95,14 @@
       "date": "2026-12-11",
       "event": "sell-filled",
       "details": "eurjpy: lucro/prejuízo virtual -0.70 EUR; fecho 174.585007; custo saída 0,15%"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "buy-signal",
+      "details": "eurusd: tendência cambial; mudança 5d -1.11%; entrada somente no próximo fecho"
     }
   ],
-  "market_date": "2026-12-11",
-  "status": "monitoring",
-  "last_attempt_utc": "2026-12-12T11:50:15+00:00"
+  "market_date": "2026-12-15",
+  "status": "active",
+  "last_attempt_utc": "2026-12-15T16:00:13+00:00"
 }
