@@ -2,16 +2,18 @@
   "schema": 1,
   "engine": "forex-autopilot-4.2",
   "started_on": "2026-10-30",
-  "last_processed": "2026-12-15",
-  "cash": 997.9774061,
-  "trade_count": 2,
-  "pending": {
-    "side": "buy",
+  "last_processed": "2026-12-16",
+  "cash": 747.9774061,
+  "trade_count": 3,
+  "pending": null,
+  "position": {
     "pair": "eurusd",
-    "signal_date": "2026-12-15",
-    "reason": "queda persistente do EUR face à moeda, com filtros técnicos"
+    "buy_date": "2026-12-16",
+    "entry_rate": 1.072271,
+    "foreign_units": 267.665648375,
+    "eur_debited": 250.0,
+    "bars_held": 0
   },
-  "position": null,
   "closed": [
     {
       "pair": "eurgbp",
@@ -100,9 +102,14 @@
       "date": "2026-12-15",
       "event": "buy-signal",
       "details": "eurusd: tendência cambial; mudança 5d -1.11%; entrada somente no próximo fecho"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "buy-filled",
+      "details": "eurusd: 250 EUR virtuais; fecho 1.072271; custo entrada 0,15%"
     }
   ],
-  "market_date": "2026-12-15",
+  "market_date": "2026-12-16",
   "status": "active",
-  "last_attempt_utc": "2026-12-15T16:00:13+00:00"
+  "last_attempt_utc": "2026-12-16T09:49:12+00:00"
 }
