@@ -2,7 +2,7 @@
   "schema": 1,
   "engine": "forex-autopilot-4.2",
   "started_on": "2026-10-30",
-  "last_processed": "2026-12-16",
+  "last_processed": "2026-12-17",
   "cash": 747.9774061,
   "trade_count": 3,
   "pending": null,
@@ -12,7 +12,7 @@
     "entry_rate": 1.072271,
     "foreign_units": 267.665648375,
     "eur_debited": 250.0,
-    "bars_held": 0
+    "bars_held": 1
   },
   "closed": [
     {
@@ -109,7 +109,7 @@
       "details": "eurusd: 250 EUR virtuais; fecho 1.072271; custo entrada 0,15%"
     }
   ],
-  "market_date": "2026-12-16",
+  "market_date": "2026-12-17",
   "status": "active",
-  "last_attempt_utc": "2026-12-16T09:49:12+00:00"
+  "last_attempt_utc": "2026-12-17T02:19:53+00:00"
 }
