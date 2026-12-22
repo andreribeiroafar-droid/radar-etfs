@@ -2,7 +2,7 @@
   "schema": 1,
   "type": "historical-research-not-live-trading",
   "data_source": "Yahoo Finance via yfinance (não oficial; adjusted daily closes)",
-  "data_as_of": "2026-12-19T01:14:36+00:00",
+  "data_as_of": "2026-12-22T03:18:34+00:00",
   "method": "signals at close t; virtual fills at next adjusted close; illustrative 0.15% each side",
   "limitations": [
     "adjusted prices may not represent tradeable fills",
@@ -74,19 +74,19 @@
           "max_drawdown_pct": -5.0,
           "trade_count": 48,
           "invested_eur": 6000.0,
-          "benchmark_return_pct": 89.506,
+          "benchmark_return_pct": 89.103,
           "benchmark_max_drawdown_pct": -35.055,
-          "excess_return_pp": -90.059
+          "excess_return_pp": -89.656
         },
         "accumulate": {
-          "final_eur": 1855.91,
-          "return_pct": 85.591,
+          "final_eur": 1861.76,
+          "return_pct": 86.176,
           "max_drawdown_pct": -35.055,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 89.506,
+          "benchmark_return_pct": 89.103,
           "benchmark_max_drawdown_pct": -35.055,
-          "excess_return_pp": -3.914
+          "excess_return_pp": -2.927
         }
       },
       "test": {
@@ -124,19 +124,19 @@
           "max_drawdown_pct": -2.978,
           "trade_count": 32,
           "invested_eur": 4000.0,
-          "benchmark_return_pct": 90.857,
+          "benchmark_return_pct": 90.365,
           "benchmark_max_drawdown_pct": -33.632,
-          "excess_return_pp": -86.246
+          "excess_return_pp": -85.754
         },
         "accumulate": {
-          "final_eur": 1882.21,
-          "return_pct": 88.221,
+          "final_eur": 1893.55,
+          "return_pct": 89.355,
           "max_drawdown_pct": -33.632,
           "trade_count": 4,
           "invested_eur": 1000.0,
-          "benchmark_return_pct": 90.857,
+          "benchmark_return_pct": 90.365,
           "benchmark_max_drawdown_pct": -33.632,
-          "excess_return_pp": -2.636
+          "excess_return_pp": -1.01
         }
       },
       "test": {
